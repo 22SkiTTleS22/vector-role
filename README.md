@@ -26,7 +26,7 @@ Ansible роль для установки и настройки [Vector](https:
     hosts: vector
     roles:
       - role: vector-role
-
+'''
 
 ## Зависимости
 
