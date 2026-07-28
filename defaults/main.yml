@@ -1,0 +1,5 @@
+---
+vector_version: "0.21.1"
+vector_install_dir: "/opt/vector"
+vector_config_dir: "/etc/vector"
+vector_config_file: "vector.yml"

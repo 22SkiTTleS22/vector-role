@@ -1,0 +1,11 @@
+[Unit]
+Description=Vector log aggregator
+After=network.target
+
+[Service]
+ExecStart=/usr/local/bin/vector --config {{ vector_config_dir }}/{{ vector_config_file }}
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target
+

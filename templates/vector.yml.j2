@@ -1,0 +1,17 @@
+sources:
+    syslog:
+      type: file
+      include:
+        - /var/log/syslog
+        - /var/log/*.log
+      ignore_older_secs: 600
+
+sinks:
+  clickhouse:
+    type: clickhouse
+    inputs:
+      - syslog
+    endpoint: "http://{{ groups['clickhouse'][0] }}:8123"
+    database: logs
+    table: syslog
+    skip_unknown_fields: true
