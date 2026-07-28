@@ -21,7 +21,7 @@ Ansible роль для установки и настройки [Vector](https:
 
 ## Пример использования
 
-  ```yaml
+```yaml
   - name: Install Vector
     hosts: vector
     roles:
